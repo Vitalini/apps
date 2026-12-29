@@ -17,10 +17,13 @@
 <h2>Optional usage statistics</h2>
 <p>From version 0.7.30, Audinio can count how you use the app, to help improve it. Usage statistics are off by default. The switch is in Settings → Statistics → "Usage statistics". While it is on, Audinio counts on your phone:</p>
 <ul><li>which screens and features you use;</li><li>sessions: how often and at what hour you open the app, how long it is on screen, and the screen where a session ended;</li><li>the number of subscriptions, playlists, filters, downloads, and queued episodes, as ranges such as 6-20;</li><li>why the app process ended, such as a crash or low memory;</li><li>the Audinio version.</li></ul>
+<p>From version 0.7.32, usage statistics can also include your estimated listening time by hour, also while the screen is off. They also count whether the episode was a downloaded file or a stream, and the playback speed.</p>
+<p>They count how episodes start and end: started from the beginning or resumed, played to the end, or left and in which part of the episode. They also count how long you wait between your tap and the start of the playback, and whether the playback failed to start.</p>
+<p>If you turned usage statistics on before version 0.7.32, listening time is not counted until you choose Include in Settings → Statistics.</p>
 <p>The counts never include podcast or episode titles, URLs, search text, playlist or filter names, your account, your device model, or an identifier of you or your phone.</p>
 <p>The counts stay on your phone. Audinio does not send them to its developer or to anyone else. They are not included in Android backup, manual backups, Google Drive synchronization, or watch synchronization.</p>
 <p>A report leaves your phone only when you share the file yourself with "Share report". The file contains up to 30 of the latest daily records, the monthly totals, the Audinio version, and the Android version. You choose who receives it, and the recipient can keep it.</p>
-<p>Daily counts are kept for 120 days. After that, only monthly totals of screens and features are kept, for 2 years. Audinio removes older counts while you use the app.</p>
+<p>Daily counts are kept for 120 days. After that, only monthly totals are kept, for 2 years; listening time is kept as a monthly total without the hours. Audinio removes older counts while you use the app.</p>
 <p>Turning the switch off stops the counting and keeps the earlier counts. To delete them, use "Delete usage data" in Settings → Statistics. This removes all counts and report files from Audinio on your phone. It does not remove a file that you already shared.</p>
 <h2>Permissions</h2>
 <p>Audinio uses network access for search, feeds, downloads, and optional synchronization. A media playback foreground service supports background audio. Notification permission supports playback controls. The Android document picker provides access to files you select for import or export.</p>
